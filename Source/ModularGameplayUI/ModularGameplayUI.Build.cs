@@ -25,6 +25,7 @@ public class ModularGameplayUI : ModuleRules
 			{
 				"CommonLoadingScreen",
 				"Core",
+				"DeveloperSettings",
 				"EnhancedInput",
 				"GameplayTags",
 				"ModularGameplayData",
